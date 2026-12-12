@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Lançar App com ONELUA e ONEmakerGUI</title>	
+</head>
+<body>
+	<h1>Lançar App com ONELUA e ONEmakerGUI</h1>
+	<h3>Simplificando a criação de Aps 'VPKs' para PSVITA Desbloqueado.</h3>
+	<p>
+		Após você descobrir que deve haver 10 caracteres únicos para 
+		cada compilação de VPK você poderá criar o instalador de Homebrew para o PSVITA, 
+		você irá padronizar o formato de escrita, assim "ONELUA1R0" sem aspas 
+		para os 7 primeiros caracteres para nome único do VPK e os 3 demais para controle 
+		de versão, lembre se que as letras no campo de ID do App devem todas elas
+		estarem em maiúsculas, você vai se especializar na criação desses Apps  
+		feitos na unha praticamente, sua unha é a linguagem Lua a linguagem Lua 
+		está aqui para simplificar o desenvolvimento, e encapsular o código difícil de C++ 
+		para uma linguagem de mais alto nível. Assim sendo o Custom Firmware é a API em C++ 
+		que explora as funcionalidades nativas do PSVITA tornando possível 
+		a criação de Apps Cozinhados em Seu Fogão de 64 bits e GPU dedicada.
+	</p>
+	<h2>Lançado o App pela raiz da Aplicação.</h2>
+	<p>
+		Há um arquivo que deve ser criado no nível da pasta <b>ux0\app</b> : Que é 
+		o arquivo que vai lançar o VPK pelo diretório, pelo menos eu testei com Vita3K no Windows
+		e <em>'Vita3K'</em> para Android e o App <em>'EmuCoreV'</em> que são emuladores 
+		para Android de PSVITA.<br>
+		Este arquivo que estou me referindo deve estar no diretório acima com a extensão .lua
+		e o nome assim: <em>'script.lua'</em> com o conteúdo escrito assim:<br>
+	</p>
+		<code>
+			<pre>
+				dofile("LUAUVITAA1/script.lua")
+			</pre>
+		</code>
+		<p>
+		Que vai lançar o arquivo <em>'script.lua'</em> da pasta de aplicativo <em>'LUAUVITAA1'</em>
+		</p>
+	<p>
+		A chamada de arquivos .lua, imagens ou outros arquivos que serão lançados no App, 
+		devem ter a raiz da aplicação assim: <em>"LUAUVITAA1/script.lua"</em>: "NOMEDOAPP/nomearquivo.extensao"<br>
+		Espero que eu tenha te esclarecido algumas coisas que eu descobri no meu desenvolvimento, e aqui estou listando 
+		para você algumas formas de desmistificar o processo de desenvolvimento e burocracias para deploy diretamente para e no console portátil.
+	</p>
+
+</body>
+</html>
+
+ONELUA1R0
