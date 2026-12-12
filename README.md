@@ -1,6 +1,8 @@
 # luau-framework
 Um framework que facilita a criação de projetos para o PlayStation Vita 
 
+Integrado no Blender 3D, com a API oficial do software
+
 Este framework funciona em paralelo à API do Kit de desenvolvimento
 do OneLua para programação com a linguagem Lua
 que torna possivel a criação de homebrews para O PSVita desbloqueado.
