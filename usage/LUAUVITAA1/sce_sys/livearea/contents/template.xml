@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<livearea style="a1" format-ver="01.00">
+	<livearea-background>
+		<image>bg0.png</image>
+	</livearea-background>
+	<gate>
+		<startup-image>startup.png</startup-image>
+	</gate>
+
+	<frame id="frame1" multi="o" autoflip="0" >
+		<liveitem>
+			<image align="left" width="99" height="99" origin="frame">frame_icon.png</image>
+
+			<text origin="image" align="outside-right">
+				<str color="#ffffff" size="19">Documentación </str>
+			</text>
+			<lang>es</lang>
+			<target>http://ONElua.x10.mx</target>
+
+		</liveitem>
+		<liveitem>
+			<image align="left" width="99" height="99" origin="frame">frame_icon.png</image>
+
+			<text origin="image" align="outside-right">
+				<str color="#ffffff" size="19">Documentation </str>
+			</text>
+			<exclude-lang>es</exclude-lang>
+			<target>http://ONElua.x10.mx</target>
+
+		</liveitem>
+	</frame>
+
+	<frame id="frame3" multi="o" autoflip="0" >
+		<liveitem>
+			<text origin="background" line-align="center" margin-bottom="1">
+				<str size="25" bold="on" shadow="on">　</str>
+				<str size="40" bold="on" shadow="on">Luau: Lua através de Algoritmos - vA01</str>
+				<str size="25" bold="on" shadow="on">　
+				</str>
+				<str size="21" bold="on" shadow="on">
+					®2023 Josiel Soares - http://josielsoares.com
+					®2017 Team ONElua - http://ONElua.x10.mx
+				</str>
+			</text>
+			<lang>es</lang>
+		</liveitem>
+		<liveitem>
+			<text origin="background" line-align="center" margin-bottom="1">
+				<str size="30" bold="on" shadow="on">　</str>
+				<str size="40" bold="on" shadow="on">Luau - vA01</str>
+				<str size="30" bold="on" shadow="on">　
+				</str>
+				<str size="21" bold="on" shadow="on">
+					Luau: Curso completo de Lua através de Algorítmos
+				</str>
+			</text>
+			<exclude-lang>es</exclude-lang>
+		</liveitem>
+	</frame>
+</livearea>
