@@ -23,3 +23,9 @@ Neste vídeo eu mostro como usar o Add-On: <br>
 
 Conheça o projeto OneLua aqui: <a href="http://onelua.x10.mx/">http://onelua.x10.mx/</a>
 
+Ambient Requiriments:
+python-3.13.13
+blender-5.3.0
+pillow-13.0.0
+
+
